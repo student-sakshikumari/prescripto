@@ -15,7 +15,7 @@ const addDoctor=async (req,res)=>{
         console.log("req.file =", req.file);
         
         //checking for all data to add doctor
-        if(!name || !email || !password || !speciality || !degree || !experience || !about || !fees || !address){
+        if(!name || !email || !password || !speciality || !degree || !experience || !about || !fees || !address || !imageFile){
             return res.json({success:false,message:"missing details"})
         }
         //validating email format
